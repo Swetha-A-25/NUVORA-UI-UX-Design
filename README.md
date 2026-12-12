@@ -50,6 +50,9 @@ The project was designed using Figma, with a focus on clean layouts, consistent 
 
 NUVORA is a UI/UX design concept created for learning and design demonstration purposes. It does not process real payments or connect to actual bank accounts.
 
+## Live Figma Design
+
+[Open NUVORA Design in Figma](https://www.figma.com/design/PXYQOpDYwaSN92rHZF0Vzs/NUVORA?node-id=0-1&t=H9aTnV7sEDFUbm2o-1)
 ## Project Backup
 
 The editable Figma project backup is included in this repository as `NUVORA.fig`.
