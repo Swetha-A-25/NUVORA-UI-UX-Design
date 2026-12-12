@@ -11,6 +11,7 @@ The project was designed using Figma, with a focus on clean layouts, consistent 
 ## Project Screens
 
 ### 1. Home – Balance Overview
+![NUVORA Home Screen](Balance%20overview.png)
 - Available bank balance display.
 - Scan & Pay option.
 - Send Money option.
@@ -18,6 +19,7 @@ The project was designed using Figma, with a focus on clean layouts, consistent 
 - Profile section.
 
 ### 2. Send Money
+![NUVORA Send Money Screen](./Send%20money.png)
 - Recipient selection.
 - Contact search.
 - UPI ID entry.
@@ -26,6 +28,7 @@ The project was designed using Figma, with a focus on clean layouts, consistent 
 - Payment review screen.
 
 ### 3. Transaction History
+![NUVORA Transaction History](./Transaction%20history.png)
 - Search transactions by name or amount.
 - Filter by All, Sent, and Received.
 - Money sent and received summaries.
