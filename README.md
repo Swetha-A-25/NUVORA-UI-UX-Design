@@ -1,71 +1,133 @@
-# NUVORA – Fintech Mobile Wallet UI/UX Design
+# 💙 NUVORA
+### Money moves. Life flows.
 
-**Money moves. Life flows.**
+**A Modern Fintech Mobile Wallet – UI/UX Design Concept**
 
-## About the Project
+![Figma](https://img.shields.io/badge/Designed%20in-Figma-8B5CF6?style=for-the-badge&logo=figma&logoColor=white)
+![UI UX](https://img.shields.io/badge/Focus-UI%2FUX%20Design-102D52?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Design%20Completed-16A34A?style=for-the-badge)
 
-NUVORA is a modern Indian fintech mobile application UI/UX design concept focused on providing a simple and user-friendly UPI payment experience.
+---
 
-The project was designed using Figma, with a focus on clean layouts, consistent typography, reusable components, and mobile-first design.
+## ✨ About NUVORA
 
-## Project Screens
+NUVORA is a modern Indian fintech mobile wallet UI/UX design concept created to explore a simple, intuitive, and user-friendly UPI payment experience.
 
-### 1. Home – Balance Overview
-![NUVORA Home Screen](Balance%20overview.png)
-- Available bank balance display.
-- Scan & Pay option.
-- Send Money option.
-- Recent transaction summary.
+The project focuses on clean layouts, consistent visual elements, clear navigation, and a mobile-first design approach.
+
+## 🔗 Explore NUVORA
+
+🎨 **[OPEN LIVE FIGMA DESIGN](https://www.figma.com/design/PXYQOpDYwaSN92rHZF0Vzs/NUVORA?node-id=0-1&t=H9aTnV7sEDFUbm2o-1)**
+
+💻 **[VIEW GITHUB REPOSITORY](https://github.com/Swetha-A-25/NUVORA-UI-UX-Design)**
+
+---
+
+## 📱 App Screens
+
+### 01 — 🏠 Home | Balance Overview
+
+![NUVORA Home Screen](./Balance%20overview.png)
+
+A simple dashboard designed to provide a clear overview of the user's balance and payment shortcuts.
+
+**Key Highlights**
+- Available bank balance.
+- Scan & Pay shortcut.
+- Send Money shortcut.
+- Recent transactions.
 - Profile section.
 
-### 2. Send Money
+### 02 — 💸 Send Money
+
 ![NUVORA Send Money Screen](./Send%20money.png)
+
+A structured payment interface designed to make recipient selection and payment entry easy to follow.
+
+**Key Highlights**
 - Recipient selection.
 - Contact search.
 - UPI ID entry.
 - Payment amount entry.
 - Optional payment note.
-- Payment review screen.
+- Payment review section.
 
-### 3. Transaction History
+### 03 — 📊 Transaction History
+
 ![NUVORA Transaction History](./Transaction%20history.png)
-- Search transactions by name or amount.
-- Filter by All, Sent, and Received.
-- Money sent and received summaries.
-- Transaction status indicators: Successful, Pending, and Failed.
 
-## Tools & Technologies
+An organized transaction view designed to make payment activity easier to understand.
+
+**Key Highlights**
+- Transaction search.
+- All, Sent, and Received filters.
+- Sent and received summaries.
+- Transaction status indicators.
+- Organized transaction groups.
+
+---
+
+## 🎨 Design System
+
+| Design Element | Specification |
+|---|---|
+| Primary Color | Dark Navy `#102D52` |
+| Background Color | Light Blue `#F3F7FC` |
+| Typography | Inter |
+| Frame Size | 430 × 932 px |
+| Design Tool | Figma |
+
+## ⭐ Design Highlights
+
+- Clean and minimal interface.
+- Consistent typography and spacing.
+- Figma Auto Layout for structured layouts.
+- Clear information hierarchy.
+- Mobile-first screen design.
+- Consistent visual language across screens.
+
+## 🛠️ Tools Used
+
 - Figma
 - Figma Auto Layout
 - UI/UX Design Principles
 - Mobile App Prototyping
 
-## Design Information
-- Primary Color: Dark Navy (#102D52)
-- Background: Light Blue (#F3F7FC)
-- Typography: Inter
-- Frame Size: 430 × 932 px
+## 📂 Repository Structure
 
-## Important Note
+```text
+NUVORA-UI-UX-Design/
+│
+├── NUVORA.fig
+├── README.md
+├── Balance overview.png
+├── Send money.png
+└── Transaction history.png
+```
 
-NUVORA is a UI/UX design concept created for learning and design demonstration purposes. It does not process real payments or connect to actual bank accounts.
+## 🎯 Project Objective
 
-## Live Figma Design
+To explore how a modern fintech mobile wallet interface can present essential payment information through a clean, structured, and user-friendly mobile experience.
 
-[Open NUVORA Design in Figma](https://www.figma.com/design/PXYQOpDYwaSN92rHZF0Vzs/NUVORA?node-id=0-1&t=H9aTnV7sEDFUbm2o-1)
-## Project Backup
+## ⚠️ Disclaimer
 
-The editable Figma project backup is included in this repository as `NUVORA.fig`.
-
-## Project Status
-
-Three mobile interface screens have been designed:
-- Home
-- Send Money
-- Transaction History
+NUVORA is a UI/UX design concept created for learning and design demonstration purposes. It is not a functional banking or payment application. It does not process real payments or connect to actual bank accounts.
 
 ---
 
-**Designed by:** Swetha A
+## 👩‍💻 Designed By
 
-**Project Category:** UI/UX Design | Fintech | Mobile Application
+**Swetha A**
+
+UI/UX Design | Fintech | Mobile Application
+
+---
+
+<div align="center">
+
+### 💙 NUVORA
+**Money moves. Life flows.**
+
+*Thank you for exploring this project!*
+
+</div>
