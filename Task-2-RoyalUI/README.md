@@ -1,57 +1,93 @@
-# RoyalUI – Design System & Component Library
+## ✨ Overview
 
-## About the Project
-RoyalUI is a UI/UX design project created in Figma. It focuses on building a reusable design system with consistent colors, typography, buttons, and text input components.
+**RoyalUI** is a modern and reusable UI design system created in Figma. It brings together essential design elements such as colors, typography, buttons, and input fields into one consistent component library.
 
-## Design System
+The goal is to make interface design more organized, scalable, and visually consistent.
 
-### Color Palette
-- Primary Royal Red – `#8B000F`
-- Dark Red – `#6D0000`
-- Light Rose – `#F8D7DA`
-- Soft Blush – `#FFF1F3`
-- Dark Navy – `#1A1A2E`
-- Slate Gray – `#4B5563`
-- Light Gray – `#E5E7EB`
-- Off White – `#FAFAFA`
-- White – `#FFFFFF`
-- Success Green – `#10B981`
-- Error Red – `#DC2626`
-- Warning Orange – `#F59E0B`
+---
 
-### Typography
-Font Family: Inter
+## 🎨 Color System
 
-- H1 – 32px Bold
-- H2 – 24px SemiBold
-- H3 – 20px SemiBold
-- H4 – 18px SemiBold
-- Body Large – 16px
-- Body Medium – 14px
-- Body Small – 12px
-- Caption – 11px
+| Color Name | Hex Code |
+|---|---|
+| Royal Red | `#8B000F` |
+| Dark Red | `#6D0000` |
+| Light Rose | `#F8D7DA` |
+| Soft Blush | `#FFF1F3` |
+| Dark Navy | `#1A1A2E` |
+| Slate Gray | `#4B5563` |
+| Light Gray | `#E5E7EB` |
+| Off White | `#FAFAFA` |
+| White | `#FFFFFF` |
+| Success Green | `#10B981` |
+| Error Red | `#DC2626` |
+| Warning Orange | `#F59E0B` |
 
-### Components
-**Buttons**
+## 🔤 Typography
+
+**Font Family:** Inter
+
+| Style | Size | Weight |
+|---|---:|---|
+| Heading 1 | 32px | Bold |
+| Heading 2 | 24px | SemiBold |
+| Heading 3 | 20px | SemiBold |
+| Heading 4 | 18px | SemiBold |
+| Body Large | 16px | Regular |
+| Body Medium | 14px | Regular |
+| Body Small | 12px | Regular |
+| Caption | 11px | Regular |
+
+## 🧩 Component Library
+
+### 1. Buttons
 - Primary, Secondary, Text
-- Default, Hover, Pressed, Disabled states
-- Small, Medium, Large sizes
+- Small, Medium, Large
+- Default, Hover, Pressed, Disabled
 
-**Text Inputs**
-- Full Name, Email Address, Password, Search
-- Default, Focused, Error, Disabled states
+### 2. Text Input Fields
+- Full Name
+- Email Address
+- Password
+- Search
 
-## Tools Used
+**Input States:** Default, Focused, Error, Disabled
+
+## ⚙️ Design Features
+
+- Reusable component variants
+- Consistent color and typography styles
+- Auto Layout-based components
+- Organized design tokens
+- Scalable component structure
+
+## 🛠️ Tools & Technologies
+
 - Figma
-- Auto Layout
+- Figma Auto Layout
 - Component Variants
 - UI/UX Design Principles
 
-## Objective
-To create a modular and reusable component library that maintains visual consistency across digital interfaces.
+## 🎯 Project Objective
 
-## Disclaimer
-This project is created for learning and UI/UX design practice.
+To build a structured and reusable design system that maintains consistency and makes future UI design workflows easier.
+# 🔴 RoyalUI – Design System & Component Library
 
-## Designed By
-Swetha A | UI/UX Design
+<p align="center">
+  <img src="RoyalUI%20Design%20System%20Showcase.png" alt="RoyalUI Design System Showcase" width="100%">
+</p>
+
+## 🔗 Figma Design
+
+[View RoyalUI in Figma](https://www.figma.com/design/HLM7zlrXgRPietLVbebyhW/RoyalUI-%E2%80%93-Design-System---Component-Library?node-id=0-1&t=kH827KscotWtIyF4-1)
+
+## 👩‍💻 Designed By
+
+**Swetha A**  
+UI/UX Design | Design Systems
+
+---
+
+<p align="center">
+  <i>Designed with consistency. Built for reusability.</i>
+</p>
