@@ -1,94 +1,102 @@
 # 👑 RoyalUI – Design System & Component Library
 
-### Build Consistent. Design Beautiful.
+<p align="center">
+  <strong>Build Consistent. Design Beautiful.</strong>
+</p>
 
-RoyalUI is a reusable UI design system created using Figma. It focuses on building consistent, reusable, and visually appealing UI components with a premium Royal Red theme.
-
----
-
-## 📌 Project Overview
-
-RoyalUI is a UI/UX design project that demonstrates the creation of a modular design system and component library.
-
-It includes colour styles, typography scales, reusable buttons, button variants, and text input components.
+<p align="center">
+  A modern, reusable UI design system crafted in Figma with a premium Royal Red theme.
+</p>
 
 ---
 
-## 🎯 Project Objective
+## ✨ Project Showcase
 
-To create a reusable and consistent design system that helps designers maintain visual consistency and improve the efficiency of UI design.
+<p align="center">
+  <img src="RoyalUI%20Design%20System%20Showcase.png" alt="RoyalUI Design System Showcase" width="100%" />
+</p>
 
 ---
 
-## 🎨 Colour Palette
+## 📌 Overview
 
-The project uses a premium Royal Red colour theme.
+**RoyalUI** is a modern and reusable UI design system created in Figma. It brings together essential design elements such as colors, typography, buttons, and input fields into one consistent component library.
 
-| Colour Name | Hex Code | Usage |
-|---|---|---|
-| Royal Red | `#8B000F` | Primary buttons and highlights |
-| Dark Red | `#6D0000` | Dark accents |
-| Light Rose | `#F8D7DA` | Soft backgrounds |
-| Soft Blush | `#FFF1F3` | Background elements |
-| Dark Navy | `#1A1A2E` | Text and headings |
-| Slate Gray | `#4B5563` | Secondary text |
-| Light Gray | `#E5E7EB` | Borders and dividers |
-| Off White | `#FAFAFA` | Background |
-| White | `#FFFFFF` | Component backgrounds |
+The goal is to make interface design more organized, scalable, and visually consistent.
+
+---
+
+## 🎨 Color System
+
+The RoyalUI design system uses a premium Royal Red palette combined with neutral shades and functional colors.
+
+| Color Name | Hex Code |
+|:---|:---:|
+| Royal Red | `#8B000F` |
+| Dark Red | `#6D0000` |
+| Light Rose | `#F8D7DA` |
+| Soft Blush | `#FFF1F3` |
+| Dark Navy | `#1A1A2E` |
+| Slate Gray | `#4B5563` |
+| Light Gray | `#E5E7EB` |
+| Off White | `#FAFAFA` |
+| White | `#FFFFFF` |
+| Success Green | `#10B981` |
+| Error Red | `#DC2626` |
+| Warning Orange | `#F59E0B` |
 
 ---
 
 ## 🔤 Typography System
 
-Typography is organized into a reusable hierarchy using the Inter font family.
+**Font Family:** Inter
 
-| Style | Size | Weight |
-|---|---:|---|
-| H1 | 32 px | Bold |
-| H2 | 24 px | SemiBold |
-| H3 | 20 px | SemiBold |
-| H4 | 18 px | SemiBold |
-| Body Large | 16 px | Regular |
-| Body Medium | 14 px | Regular |
-| Body Small | 12 px | Regular |
-| Caption | 11 px | Regular |
+A consistent typography scale helps maintain readability and visual hierarchy throughout the design system.
+
+| Typography Style | Size | Weight |
+|:---|:---:|:---:|
+| Heading 1 | 32px | Bold |
+| Heading 2 | 24px | SemiBold |
+| Heading 3 | 20px | SemiBold |
+| Heading 4 | 18px | SemiBold |
+| Body Large | 16px | Regular |
+| Body Medium | 14px | Regular |
+| Body Small | 12px | Regular |
+| Caption | 11px | Regular |
 
 ---
 
-## 🔘 Button Components
+## 🧩 Component Library
 
-The button system includes three main variants:
+### 01. Button Components
 
-- Primary Button
-- Secondary Button
-- Text Button
+Three reusable button variants:
 
-### Button States
+- Primary
+- Secondary
+- Text
 
+**Button Sizes**
+- Small
+- Medium
+- Large
+
+**Button States**
 - Default
 - Hover
 - Pressed
 - Disabled
 
-### Button Sizes
+### 02. Text Input Components
 
-- Small
-- Medium
-- Large
-
----
-
-## 📝 Text Input Components
-
-Reusable text input components include:
+Reusable input fields designed for common interface requirements:
 
 - Full Name
 - Email Address
 - Password
 - Search
 
-### Input States
-
+**Input States**
 - Default
 - Focused
 - Error
@@ -98,75 +106,62 @@ Reusable text input components include:
 
 ## 🖼️ Design Screenshots
 
-### 01 – RoyalUI Color Palette
+Explore the key sections of the RoyalUI design system.
 
-![RoyalUI Color Palette](<Screenshots/RoyalUI · Color.png>)
+### 01 – Color System
 
-### 02 – RoyalUI Design System
+![RoyalUI Color System](<Screenshots/RoyalUI · Color.png>)
+
+### 02 – Design System
 
 ![RoyalUI Design System](<Screenshots/RoyalUI · Design system.png>)
 
-### 03 – RoyalUI Main Components
+### 03 – Main Components
 
 ![RoyalUI Main Components](<Screenshots/RoyalUI · Main components.png>)
 
-### 04 – RoyalUI Typography
+### 04 – Typography
 
 ![RoyalUI Typography](<Screenshots/RoyalUI · Typography.png>)
 
 ---
 
-## ✨ Key Features
+## ⚙️ Design Features
 
-- Reusable UI components
-- Consistent colour system
-- Organized typography hierarchy
-- Multiple button variants and states
-- Reusable text input components
-- Consistent visual styling
-- Modular component library
+- Reusable component variants
+- Consistent color and typography styles
+- Auto Layout-based components
+- Organized design tokens
+- Scalable component structure
 
 ---
 
-## 🛠️ Tools Used
+## 🎯 Project Objective
 
-- Figma
-- UI/UX Design
-- Auto Layout
-- Components and Variants
-- Design Tokens
+To build a structured and reusable design system that maintains consistency and makes future UI design workflows easier.
+
+---
+
+## 🛠️ Tools & Technologies
+
+| Tool / Technology | Purpose |
+|:---|:---|
+| Figma | UI design and component creation |
+| Figma Auto Layout | Structured layouts |
+| Component Variants | Reusable UI components |
+| UI/UX Design Principles | Consistent user interface design |
 
 ---
 
 ## 🔗 Figma Design
 
-Explore the RoyalUI design system:
+Explore the complete RoyalUI design system and component library.
 
-**[View RoyalUI – Design System & Component Library](https://www.figma.com/design/HLM7zlrXgRPietLVbebyhW/RoyalUI-%E2%80%93-Design-System---Component-Library?node-id=0-1&t=kH827KscotWtIyF4-1)**
-
----
-
-## 🎬 Project Showcase
-
-*Showcase video will be added here.*
-
----
-
-## 📂 Project Structure
-
-```text
-Task-2-RoyalUI/
-│
-├── README.md
-│
-├── Screenshots/
-│   ├── RoyalUI · Color.png
-│   ├── RoyalUI · Design system.png
-│   ├── RoyalUI · Main components.png
-│   └── RoyalUI · Typography.png
-│
-└── RoyalUI Design System Showcase.png
-```
+<p align="center">
+  <a href="https://www.figma.com/design/HLM7zlrXgRPietLVbebyhW/RoyalUI-%E2%80%93-Design-System---Component-Library?node-id=0-1&t=kH827KscotWtIyF4-1">
+    <strong>🎨 View RoyalUI in Figma</strong>
+  </a>
+</p>
 
 ---
 
@@ -176,6 +171,10 @@ Task-2-RoyalUI/
 
 B.Tech – Artificial Intelligence and Data Science
 
+UI/UX Design | Design Systems
+
 ---
 
-*RoyalUI – Build Consistent. Design Beautiful.*
+<p align="center">
+  <i>Designed with consistency. Built for reusability.</i>
+</p>
