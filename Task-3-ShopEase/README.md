@@ -138,10 +138,6 @@ Explore the complete ShopEase design and prototype:
 ### Prototype Walkthrough
 [Watch Prototype Walkthrough Video](Prototype%20Walkthrough%20Video.mp4)
 
-### Project Showcase
-[Watch / View Showcase Video](ShopEase-Showcase-Video.mp4)
-
----
 
 ## 📂 Project Structure
 
