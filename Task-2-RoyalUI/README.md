@@ -152,6 +152,15 @@ To build a structured and reusable design system that maintains consistency and 
 | UI/UX Design Principles | Consistent user interface design |
 
 ---
+## 🎬 RoyalUI Showcase Video
+
+Watch the RoyalUI design system and component library walkthrough.
+
+<p align="center">
+  <a href="./RoyalUI-Showcase-Video1.mp4">
+    <strong>▶ Watch RoyalUI Showcase Video</strong>
+  </a>
+</p>
 
 ## 🔗 Figma Design
 
