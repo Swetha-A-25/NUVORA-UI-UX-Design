@@ -8,9 +8,17 @@ ShopEase is a mobile e-commerce UI/UX design project created using Figma. It foc
 
 ## 📌 Project Overview
 
-ShopEase demonstrates a complete mobile shopping journey, from browsing products to successful order confirmation.
+ShopEase demonstrates a complete mobile shopping journey, starting from browsing products and ending with successful order confirmation.
 
-The main goal is to make online shopping easier through an organized interface, clear product information, and a simple checkout process.
+The main objective is to create a smooth and easy shopping experience through a clean interface, organized layouts, and simple navigation.
+
+---
+
+## 🎯 Project Objective
+
+To design a user-friendly e-commerce mobile application that simplifies the shopping and checkout process through consistent UI elements, clear product information, and easy navigation.
+
+---
 
 ## 📱 Screens Designed
 
@@ -25,7 +33,7 @@ The project consists of six main mobile screens.
 ### 2. Product Details
 - Product image and description
 - Product rating and price
-- Color selection
+- Product color selection
 - Quantity selection
 - Add to Cart and Buy Now buttons
 
@@ -58,6 +66,28 @@ The project consists of six main mobile screens.
 
 ---
 
+## 🖼️ Design Preview
+
+### 01 – Home Page
+![ShopEase Home Page](Screenshots/Home-Page.png)
+
+### 02 – Product Details
+![ShopEase Product Details](Screenshots/Product-Details.png)
+
+### 03 – Shopping Cart
+![ShopEase Shopping Cart](Screenshots/Shopping-Cart.png)
+
+### 04 – Shipping Address
+![ShopEase Shipping Address](Screenshots/Shipping-Address.png)
+
+### 05 – Payment Method
+![ShopEase Payment Method](Screenshots/Payment-Method.png)
+
+### 06 – Order Confirmation
+![ShopEase Order Confirmation](Screenshots/Order-Confirmation.png)
+
+---
+
 ## 🎨 Design System
 
 **Color Theme:** Soft Purple & White
@@ -67,7 +97,7 @@ The project consists of six main mobile screens.
 | Primary Purple | `#8B5CF6` | Buttons and highlights |
 | Light Lavender | `#EDE9FE` | Secondary elements |
 | Background | `#F8F7FF` | Page background |
-| Dark Text | `#1E1B4B` | Headings and text |
+| Dark Text | `#1E1B4B` | Headings and content |
 | Accent Purple | `#A78BFA` | Highlights |
 
 **Typography:** Modern, clean, and readable typography.
@@ -82,6 +112,7 @@ The project consists of six main mobile screens.
 - Clear product and price information
 - Organized checkout flow
 - User-friendly interface elements
+- Six-screen shopping experience
 
 ---
 
@@ -89,7 +120,7 @@ The project consists of six main mobile screens.
 
 - Figma
 - UI/UX Design
-- Prototyping
+- Figma Prototyping
 - Mobile App Design
 
 ---
@@ -98,18 +129,39 @@ The project consists of six main mobile screens.
 
 Explore the complete ShopEase design and prototype:
 
-**[View ShopEase – E-Commerce Checkout Prototype](https://www.figma.com/design/Wumx7zmeySFXJaY9Az498R/ShopEase-%E2%80%93-E-Commerce-Checkout-Prototype?node-id=0-1&t=snrJv75IdFQLHJ5r-1)
----
-
-## 🎥 Project Demo Video
-
-Showcase video will be added here.
+**[View ShopEase – E-Commerce Checkout Prototype](https://www.figma.com/design/Wumx7zmeySFXJaY9Az498R/ShopEase-%E2%80%93-E-Commerce-Checkout-Prototype?node-id=0-1&t=snrJv75IdFQLHJ5r-1)**
 
 ---
 
-## 🎯 Project Objective
+## 🎬 Project Videos
 
-To design a user-friendly e-commerce checkout experience that simplifies the online shopping journey through clear layouts, consistent UI elements, and easy navigation.
+### Prototype Walkthrough
+[Watch / View Prototype Video](ShopEase-Prototype.mp4)
+
+### Project Showcase
+[Watch / View Showcase Video](ShopEase-Showcase-Video.mp4)
+
+---
+
+## 📂 Project Structure
+
+```text
+Task-3-ShopEase/
+│
+├── README.md
+│
+├── Screenshots/
+│   ├── Home-Page.png
+│   ├── Product-Details.png
+│   ├── Shopping-Cart.png
+│   ├── Shipping-Address.png
+│   ├── Payment-Method.png
+│   └── Order-Confirmation.png
+│
+├── ShopEase-Prototype.mp4
+│
+└── ShopEase-Showcase-Video.mp4
+```
 
 ---
 
