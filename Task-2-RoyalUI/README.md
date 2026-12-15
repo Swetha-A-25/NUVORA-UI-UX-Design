@@ -152,6 +152,21 @@ To build a structured and reusable design system that maintains consistency and 
 | UI/UX Design Principles | Consistent user interface design |
 
 ---
+## 📂 Project Structure
+
+```text
+Task-2-RoyalUI/
+│
+├── README.md
+├── RoyalUI Design System Showcase.png
+├── RoyalUI-Showcase-Video1.mp4
+│
+└── Screenshots/
+    ├── RoyalUI · Color.png
+    ├── RoyalUI · Design system.png
+    ├── RoyalUI · Main components.png
+    └── RoyalUI · Typography.png
+```
 ## 🎬 RoyalUI Showcase Video
 
 Watch the RoyalUI design system and component library walkthrough.
