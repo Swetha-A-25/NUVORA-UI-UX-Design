@@ -155,8 +155,6 @@ Task-3-ShopEase/
 │   └── Order-Confirmation.png
 │
 ├── ShopEase-Prototype.mp4
-│
-└── ShopEase-Showcase-Video.mp4
 ```
 
 ---
