@@ -145,16 +145,14 @@ Explore the complete ShopEase design and prototype:
 Task-3-ShopEase/
 │
 ├── README.md
-│
-├── Screenshots/
-│   ├── Home-Page.png
-│   ├── Product-Details.png
-│   ├── Shopping-Cart.png
-│   ├── Shipping-Address.png
-│   ├── Payment-Method.png
-│   └── Order-Confirmation.png
-│
-├── ShopEase-Prototype.mp4
+├── Prototype Walkthrough Video.mp4
+└── Screenshots/
+    ├── 01 · Home.png
+    ├── 02 · Product details.png
+    ├── 03 · Shopping cart.png
+    ├── 04 · Shipping address.png
+    ├── 05 · Payment method.png
+    └── 06 · Order confirmation.png
 ```
 
 ---
