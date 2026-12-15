@@ -67,6 +67,18 @@ An organized transaction view designed to make payment activity easier to unders
 
 ---
 
+## 🎬 NUVORA Workflow Video
+
+Watch the NUVORA design workflow and project walkthrough.
+
+<p align="center">
+  <a href="NUVORA%20WORKFLOW.mp4">
+    <strong>▶ Watch NUVORA Workflow Video</strong>
+  </a>
+</p>
+
+---
+
 ## 🎨 Design System
 
 | Design Element | Specification |
@@ -126,9 +138,9 @@ UI/UX Design | Fintech | Mobile Application
 <div align="center">
 
 ### 💙 NUVORA
+
 **Money moves. Life flows.**
 
 *Thank you for exploring this project!*
 
 </div>
-
