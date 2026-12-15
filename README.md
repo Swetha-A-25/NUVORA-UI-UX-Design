@@ -1,117 +1,148 @@
-# 💙 NUVORA
-### Money moves. Life flows.
+# 🎨 UI/UX Design Portfolio
 
-**A Modern Fintech Mobile Wallet – UI/UX Design Concept**
+<p align="center">
+  <strong>Designing Experiences. Creating Impact.</strong>
+</p>
 
-![Figma](https://img.shields.io/badge/Designed%20in-Figma-8B5CF6?style=for-the-badge&logo=figma&logoColor=white)
-![UI UX](https://img.shields.io/badge/Focus-UI%2FUX%20Design-102D52?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Design%20Completed-16A34A?style=for-the-badge)
-
----
-
-## ✨ About NUVORA
-
-NUVORA is a modern Indian fintech mobile wallet UI/UX design concept created to explore a simple, intuitive, and user-friendly UPI payment experience.
-
-The project focuses on clean layouts, consistent visual elements, clear navigation, and a mobile-first design approach.
-
-## 🔗 Explore NUVORA
-
-🎨 **[OPEN LIVE FIGMA DESIGN](https://www.figma.com/design/PXYQOpDYwaSN92rHZF0Vzs/NUVORA?node-id=0-1&t=H9aTnV7sEDFUbm2o-1)**
-
-💻 **[VIEW GITHUB REPOSITORY](https://github.com/Swetha-A-25/NUVORA-UI-UX-Design)**
+<p align="center">
+  A collection of UI/UX design projects showcasing creativity, visual consistency, user-centered thinking, and practical design skills.
+</p>
 
 ---
 
-## 📱 App Screens
+## 👩‍💻 About Me
 
-### 01 — 🏠 Home | Balance Overview
+Hi! I'm **Swetha A**, a B.Tech Artificial Intelligence and Data Science student interested in UI/UX Design and creating user-friendly digital experiences.
 
-![NUVORA Home Screen](./Balance%20overview.png)
-
-A simple dashboard designed to provide a clear overview of the user's balance and payment shortcuts.
-
-**Key Highlights**
-- Available bank balance.
-- Scan & Pay shortcut.
-- Send Money shortcut.
-- Recent transactions.
-- Profile section.
-
-### 02 — 💸 Send Money
-
-![NUVORA Send Money Screen](./Send%20money.png)
-
-A structured payment interface designed to make recipient selection and payment entry easy to follow.
-
-**Key Highlights**
-- Recipient selection.
-- Contact search.
-- UPI ID entry.
-- Payment amount entry.
-- Optional payment note.
-- Payment review section.
-
-### 03 — 📊 Transaction History
-
-![NUVORA Transaction History](./Transaction%20history.png)
-
-An organized transaction view designed to make payment activity easier to understand.
-
-**Key Highlights**
-- Transaction search.
-- All, Sent, and Received filters.
-- Sent and received summaries.
-- Transaction status indicators.
-- Organized transaction groups.
+This portfolio showcases my UI/UX design projects created using Figma, focusing on clean interfaces, consistent design systems, and intuitive user experiences.
 
 ---
 
-## 🎨 Design System
+## 🚀 Projects
 
-| Design Element | Specification |
+### 01. 💙 NUVORA – Fintech Mobile Wallet
+
+**Money moves. Life flows.**
+
+A modern Indian fintech mobile wallet UI/UX concept designed to provide a simple and intuitive UPI payment experience.
+
+**Key Highlights**
+- Balance overview dashboard
+- Send Money interface
+- Transaction History
+- Consistent visual design
+- Mobile-first layout
+
+**Tools:** Figma, Auto Layout, UI/UX Design
+
+🔗 [View NUVORA Project](Task-1-NUVORA/README.md)
+
+🎨 [Open Figma Design](https://www.figma.com/design/PXYQOpDYwaSN92rHZF0Vzs/NUVORA?node-id=0-1&t=H9aTnV7sEDFUbm2o-1)
+
+---
+
+### 02. 👑 RoyalUI – Design System & Component Library
+
+**Build Consistent. Design Beautiful.**
+
+A reusable UI design system created in Figma using a premium Royal Red theme. It focuses on organizing design elements into reusable components.
+
+**Key Highlights**
+- Royal Red colour palette
+- Typography scale
+- Reusable button components
+- Button variants and states
+- Text input components
+- Auto Layout and component variants
+
+**Tools:** Figma, Auto Layout, Components, Variants
+
+🔗 [View RoyalUI Project](Task-2-RoyalUI/README.md)
+
+🎨 [Open Figma Design](https://www.figma.com/design/HLM7zlrXgRPietLVbebyhW/RoyalUI-%E2%80%93-Design-System---Component-Library?node-id=0-1&t=kH827KscotWtIyF4-1)
+
+---
+
+### 03. 🛍️ ShopEase – E-Commerce Checkout Prototype
+
+**Shop Smart. Checkout Easy.**
+
+A mobile e-commerce UI/UX prototype designed to provide a smooth shopping journey, from browsing products to order confirmation.
+
+**Key Highlights**
+- Home Page
+- Product Details
+- Shopping Cart
+- Shipping Address
+- Payment Method
+- Order Confirmation
+- Prototype walkthrough video
+
+**Tools:** Figma, UI/UX Design, Prototyping
+
+🔗 [View ShopEase Project](Task-3-ShopEase/README.md)
+
+🎨 [Open Figma Design](https://www.figma.com/design/Wumx7zmeySFXJaY9Az498R/ShopEase-%E2%80%93-E-Commerce-Checkout-Prototype?t=snrJv75IdFQLHJ5r-1)
+
+---
+
+## 🛠️ Tools & Technologies
+
+| Tool | Purpose |
 |---|---|
-| Primary Color | Dark Navy `#102D52` |
-| Background Color | Light Blue `#F3F7FC` |
-| Typography | Inter |
-| Frame Size | 430 × 932 px |
-| Design Tool | Figma |
+| Figma | UI/UX Design |
+| Auto Layout | Structured layouts |
+| Components & Variants | Reusable design elements |
+| Prototyping | Interactive user flows |
+| GitHub | Project documentation and portfolio |
 
-## ⭐ Design Highlights
+---
 
-- Clean and minimal interface.
-- Consistent typography and spacing.
-- Figma Auto Layout for structured layouts.
-- Clear information hierarchy.
-- Mobile-first screen design.
-- Consistent visual language across screens.
+## 💡 Skills Demonstrated
 
-## 🛠️ Tools Used
+- User Interface Design
+- User Experience Principles
+- Mobile App Design
+- Design Systems
+- Component Libraries
+- Typography and Colour Systems
+- Figma Prototyping
+- Design Consistency
+- GitHub Documentation
 
-- Figma
-- Figma Auto Layout
-- UI/UX Design Principles
-- Mobile App Prototyping
+---
 
 ## 📂 Repository Structure
 
 ```text
-NUVORA-UI-UX-Design/
+Swetha-UIUX-Design-Portfolio/
 │
-├── NUVORA.fig
 ├── README.md
-├── Balance overview.png
-├── Send money.png
-└── Transaction history.png
+│
+├── Task-1-NUVORA/
+│   ├── README.md
+│   ├── NUVORA.fig
+│   ├── NUVORA WORKFLOW.mp4
+│   ├── Balance overview.png
+│   ├── Send money.png
+│   └── Transaction history.png
+│
+├── Task-2-RoyalUI/
+│   ├── README.md
+│   ├── RoyalUI Design System Showcase.png
+│   └── Screenshots/
+│
+└── Task-3-ShopEase/
+    ├── README.md
+    ├── Prototype Walkthrough Video.mp4
+    └── Screenshots/
 ```
 
-## 🎯 Project Objective
+---
 
-To explore how a modern fintech mobile wallet interface can present essential payment information through a clean, structured, and user-friendly mobile experience.
+## 🎯 Portfolio Objective
 
-## ⚠️ Disclaimer
-
-NUVORA is a UI/UX design concept created for learning and design demonstration purposes. It is not a functional banking or payment application. It does not process real payments or connect to actual bank accounts.
+To showcase my learning and practical experience in UI/UX design through different projects, demonstrating my ability to create user-friendly interfaces, reusable components, and consistent digital experiences.
 
 ---
 
@@ -119,15 +150,16 @@ NUVORA is a UI/UX design concept created for learning and design demonstration p
 
 **Swetha A**
 
-UI/UX Design | Fintech | Mobile Application
+B.Tech – Artificial Intelligence and Data Science
+
+UI/UX Design | Mobile App Design | Design Systems
 
 ---
 
-<div align="center">
+<p align="center">
+  <strong>Thank you for visiting my portfolio!</strong>
+</p>
 
-### 💙 NUVORA
-**Money moves. Life flows.**
-
-*Thank you for exploring this project!*
-
-</div>
+<p align="center">
+  <i>Think creatively. Design thoughtfully. Build consistently.</i>
+</p>
