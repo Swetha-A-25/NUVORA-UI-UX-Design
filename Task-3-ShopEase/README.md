@@ -136,7 +136,7 @@ Explore the complete ShopEase design and prototype:
 ## 🎬 Project Videos
 
 ### Prototype Walkthrough
-[Watch / View Prototype Video](ShopEase-Prototype.mp4)
+[Watch Prototype Walkthrough Video](Prototype%20Walkthrough%20Video.mp4)
 
 ### Project Showcase
 [Watch / View Showcase Video](ShopEase-Showcase-Video.mp4)
