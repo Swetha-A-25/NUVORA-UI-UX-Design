@@ -69,22 +69,22 @@ The project consists of six main mobile screens.
 ## 🖼️ Design Preview
 
 ### 01 – Home Page
-![ShopEase Home Page](Screenshots/Home-Page.png)
+![Home Page](<Screenshots/01 · Home.png>)
 
 ### 02 – Product Details
-![ShopEase Product Details](Screenshots/Product-Details.png)
+![Product Details](<Screenshots/02 · Product details.png>)
 
 ### 03 – Shopping Cart
-![ShopEase Shopping Cart](Screenshots/Shopping-Cart.png)
+![Shopping Cart](<Screenshots/03 · Shopping cart.png>)
 
 ### 04 – Shipping Address
-![ShopEase Shipping Address](Screenshots/Shipping-Address.png)
+![Shipping Address](<Screenshots/04 · Shipping address.png>)
 
 ### 05 – Payment Method
-![ShopEase Payment Method](Screenshots/Payment-Method.png)
+![Payment Method](<Screenshots/05 · Payment method.png>)
 
 ### 06 – Order Confirmation
-![ShopEase Order Confirmation](Screenshots/Order-Confirmation.png)
+![Order Confirmation](<Screenshots/06 · Order confirmation.png>)
 
 ---
 
